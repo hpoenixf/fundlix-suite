@@ -36,6 +36,16 @@ npx @fundlix/suite@0.2.0 update history --apply
 npx @fundlix/suite@0.2.0 doctor
 ```
 
+
+To summarize a saved report offline, run this example from a Suite checkout:
+
+```sh
+node examples/doctor-summary/summary.mjs < doctor-result.json
+```
+
+The example lists each Skill with its original status and reason, distinguishes optional absences, and exits 0 for a passing report, 1 for a failing report, or 2 for malformed input. It reads only the saved JSON.
+
+
 ## 2. Find the decision / 查找研发决定
 
 ```sh
