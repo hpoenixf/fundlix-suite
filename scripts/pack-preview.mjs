@@ -56,11 +56,11 @@ try {
   const manifest = {
     name: pkg.name, version: release ? pkg.version : pkg.version + '-preview.1',
     ...(release ? {publishConfig: {access: 'public'}} : {private: true}),
-    description: 'Check engineering evidence and install only the project Skills you choose.', type: 'module',
+    description: 'Find overlapping work plans and check which revision a release report actually verified.', type: 'module',
     license: pkg.license, engines, bin: {[catalog.name]: 'bin/agent-engineering-suite.mjs'},
     files: Object.keys(inputs),
     repository: {type: 'git', url: 'git+https://github.com/' + repository + '.git'},
-    homepage: 'https://github.com/' + repository + '#readme',
+    homepage: 'https://fundlix.net/developers/suite/',
     bugs: {url: 'https://github.com/' + repository + '/issues'},
   };
   writeFileSync(join(stage, 'package.json'), JSON.stringify(manifest, null, 2) + '\n');
