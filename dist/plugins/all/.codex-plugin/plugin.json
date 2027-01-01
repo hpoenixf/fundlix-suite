@@ -1,6 +1,6 @@
 {
   "name": "agent-engineering-suite",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "description": "Evidence-driven engineering workflows, independently installable as skills or Codex plugins.",
   "author": {
     "name": "hpoenixf"
