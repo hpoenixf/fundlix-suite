@@ -2,19 +2,21 @@
 
 [English](README.md) · [开发者文档](https://fundlix.net/zh-CN/developers/suite/) · [路线图](ROADMAP.md) · [两张工单，同一个文件](docs/handoff.md) · [参与贡献](CONTRIBUTING.md) · [完整介绍](https://hpoenixf.com/fundlix-article/articles/agent-engineering-suite) · [English introduction](https://hpoenixf.com/fundlix-article/en/articles/agent-engineering-suite)
 
-**确认打勾的研发任务能找到对应证据，不把“文件存在”当成质量过关。**
+**任务勾选了“已完成”，对应的测试记录在哪儿？**
+
+Fundlix Suite 能沿着任务找到关联的检查记录和证据文件。**工作做得好不好，仍要看证据的内容。**
 
 原 Agent Engineering Suite。npm 包 `@fundlix/suite`、现有 CLI、Skill、插件标识和项目安装回执保持不变。
 
 ## 不用 Key，先验一条任务
 
-在空目录运行。首次下载用 npm；示例不改项目文件，不用 Key、模型、数据库或插件。
+在空目录运行下面的命令。首次下载需要联网。示例不会修改项目文件，也无需密钥、模型、数据库或插件。
 
 ```sh
 npx --yes --ignore-scripts @fundlix/suite@0.5.1 demo
 ```
 
-实际输出节选（合成任务）：
+这条虚构任务的检查结果里，`issues` 为空，表示检查没有发现结构问题。再看最后一行，工作质量仍待核实。
 
 ```text
 "issues": [],
