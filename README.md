@@ -25,7 +25,7 @@ Excerpt from the actual synthetic-task output:
 <details>
 <summary>Supported Node.js versions and source setup</summary>
 
-The 0.6.0 source candidate extends the architecture and spec flow guidance for durable entity identity, groups optional CLI examples, and uses the renamed Suite repository. The 0.5.1 native installation receipt remains historical evidence; the candidate is available from npm only after its own release succeeds.
+The 0.6.1 source candidate extends the architecture and spec flow guidance for durable entity identity, groups optional CLI examples, and uses the renamed Suite repository. It retains the 0.6.0 functionality; the immutable 0.6.0 tag was registered but its npm publication failed before upload, so it is not a released package. The 0.5.1 native installation receipt remains historical evidence. The 0.6.1 candidate becomes available from npm only after its own release succeeds.
 
 The released 0.5.1 npm package supports Node 22.x, 24.x and 26.11.1–26.x; source builds follow the repository requirements. From a checkout, `node bin/agent-engineering-suite.mjs demo` runs the same check without an install. For an unpublished checkout, use the [offline archive](docs/npm-preview.md). The existing `spec-flow` linter checks a fictional completed task, an observation and its local artifact. It does not assess the work itself.
 
