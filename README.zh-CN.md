@@ -25,6 +25,8 @@ npx --yes --ignore-scripts @fundlix/suite@0.5.1 demo
 <details>
 <summary>Node 兼容范围和源码入口</summary>
 
+0.6.0 源码候选完善 Architecture 与 Spec Flow 的持久实体身份评审，归并可选 CLI 案例，并采用新 Suite 仓库名称。0.5.1 原生安装回执仍是历史证据；候选仅在独立正式发布成功后才可从 npm 获取。
+
 公开 npm 包 0.5.1 支持 Node 22.x、24.x 或 26.11.1–26.x；源码构建按仓库的 Node 要求。已有源码可在仓库根目录运行 `node bin/agent-engineering-suite.mjs demo`，无需安装；未发布的源码可用[离线安装包](docs/npm-preview.md)。示例用现有 `spec-flow` 核对一个已打勾的合成任务、观察记录和证据文件，没有评判工作结果。
 
 </details>
