@@ -33,7 +33,7 @@ test('install the ' + mode + ' tarball in a fresh offline consumer', async t => 
   assert.equal(manifest.name, '@fundlix/suite');
   const repository = publicationRepository();
   assert.deepEqual(manifest.repository, {type: 'git', url: 'git+https://github.com/' + repository + '.git'});
-  assert.equal(manifest.homepage, 'https://github.com/' + repository + '#readme');
+  assert.equal(manifest.homepage, 'https://fundlix.net/developers/suite/');
   assert.deepEqual(manifest.bugs, {url: 'https://github.com/' + repository + '/issues'});
   assert.deepEqual(manifest.bin, {'agent-engineering-suite': 'bin/agent-engineering-suite.mjs'});
   assert.equal(manifest.publishConfig?.access, release ? 'public' : undefined);

@@ -1,17 +1,37 @@
 # Fundlix Suite · 工程工具箱
 
-Run a check or add a few Skills to one project. Requires Node 22.x, 24.x or 26.11.1–26.x. No runtime npm dependencies, install hooks, API keys or model calls.
+Two tasks are ready to start. Will they edit the same file? Check the work plans before handing them to two people or agents:
 
-在项目根目录运行。只想体验用 `demo`，想选模块用 `init`。安装 npm 包本身不会启用 Skill。
+两项任务可以同时开工吗？先用随包案例查一下它们准备改哪些文件：
 
-The demo checks engineering evidence, not an agent’s answers. 看研发证据路径是否存在，请用本包；要评已保存的回答，请用 [Fundlix Eval](https://github.com/hpoenixf/fundlix-eval)；要查带日期的观察值，请用 [Fundlix Data](https://github.com/hpoenixf/fundlix-data)；要从问题生成研究报告，请用 [Fundlix](https://github.com/hpoenixf/fundlix)。
+```sh
+npx @fundlix/suite work --example
+```
+
+The `shared` list contains `src/store.mts`: the two plans both name that file. Coordinate who edits it, or change one plan before starting. This compares declared paths; it does not inspect a live checkout or predict a Git merge conflict.
+
+输出的 `shared` 里有 `src/store.mts`，说明两个计划都列出了它。可以先指定由谁修改，再并行做其余部分。它比较的是计划里的路径，不是预判 Git 一定会冲突。
+
+[Developer guide](https://fundlix.net/developers/suite/) · [中文开发文档](https://fundlix.net/zh-CN/developers/suite/) · [Use it in your project or CI](https://github.com/hpoenixf/fundlix-suite/blob/main/docs/project-checks.md)
+
+Run checks without installing any Skills. To add selected Skills to a project, run `npx @fundlix/suite init` in its root. Node 22.x, 24.x or 26.11.1–26.x; no runtime npm dependencies or model keys.
+
+工程证据（计划、提交、验收记录）用 Suite；评已保存的 Agent 回答用 [Eval](https://github.com/hpoenixf/fundlix-eval)；查带日期的观察值用 [Data](https://github.com/hpoenixf/fundlix-data)；从问题生成研究报告用 [Fundlix](https://github.com/hpoenixf/fundlix)。只做检查不必安装 Skill。
+
+For a walkthrough or interactive Skill selection / 演示与按需安装：
 
 ```sh
 npx @fundlix/suite demo
 npx @fundlix/suite init
 ```
 
-To pin the CLI for a team, run `npm install -D --save-exact @fundlix/suite`. The local executable is `agent-engineering-suite`. In a terminal, choose a mode, review the target and confirm with **y**. Press Enter at the final prompt to cancel. For scripts, choose one line below. Omit `--apply` for a preview.
+To pin a version for the whole team / 团队项目固定版本：
+
+```sh
+npm install -D --save-exact @fundlix/suite
+```
+
+The local executable is `agent-engineering-suite`. In a terminal, choose a mode, review the target and confirm with **y**. Press Enter at the final prompt to cancel. For scripts, choose one line below. Omit `--apply` for a preview.
 
 ```sh
 # 入门 · One Skill for task evidence
